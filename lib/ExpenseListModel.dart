@@ -30,13 +30,13 @@ class ExpenseListModel extends Model{
     });
   }
 
-  Expense byId(int id){
+  Expense? byId(int id){
     for(var i=0;i<_items.length;i++){
       if(_items[i].id==id){
         return _items[i];
       }
     }
-    return Expense(1, 1, DateTime.now(), "");
+    return null;
   }
 
   void add(Expense item){
