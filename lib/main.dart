@@ -4,6 +4,7 @@ import 'Expense.dart';
 import 'ExpenseListModel.dart';
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
   final expenses = ExpenseListModel();
   runApp(ScopedModel<ExpenseListModel>(model: expenses, child: MyApp()));
 }
